@@ -1,20 +1,20 @@
 {
-  "name": "xknx",
-  "package": "xknx",
-  "version": "1.0.0",
-  "title": "مكتبة xknx — مكتبة xknx للغة APL للغة APL",
-  "description": "مكتبة xknx للغة APL. كلمات عربية للغة APL تلف حزمة xknx.",
-  "entry": "xknx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xknx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xknx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xknx"
+ "name": "xknx",
+ "package": "xknx",
+ "version": "1.0.0",
+ "title": "مكتبة xknx للغة APL",
+ "description": "مكتبة xknx للغة APL. كلمات عربية للغة APL تلف حزمة xknx.",
+ "entry": "xknx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xknx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xknx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xknx"
 }
